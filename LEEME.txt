@@ -1,0 +1,10 @@
+Portafolio de Laura Pinto: archivos para subir a la web
+
+Sube TODO el contenido de esta carpeta (index.html, img/ y previews/) a la raíz de tu hosting, sin cambiar los nombres de las carpetas.
+
+- Netlify: entra a app.netlify.com/drop y arrastra la carpeta completa.
+- Hosting con cPanel o Hostinger: abre el Administrador de archivos, entra a public_html y sube el .zip; luego usa "Extraer".
+
+Idioma: la página abre en español si el navegador está en español y en inglés si no. El botón ES / EN del menú lo cambia y lo recuerda. También puedes compartir el enlace en inglés agregando ?lang=en al final de la dirección.
+Las fuentes y animaciones cargan desde Internet, así que la página necesita conexión.
+Este archivo LEEME.txt no hace falta subirlo.
