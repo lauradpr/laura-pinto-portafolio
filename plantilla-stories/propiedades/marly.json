@@ -1,0 +1,40 @@
+{
+  "video": "/ruta/al/video-original-marly.mp4",
+  "recorte_ffmpeg": "crop=1080:606:0:657",
+  "salida": "../marly-story.mp4",
+  "propiedad": {
+    "titulo": "Apartamento en Marly",
+    "subtitulo": "Bogotá  ·  48 m²  ·  Estilo clásico",
+    "etiqueta": "EN ARRIENDO",
+    "subtitulo_cierre": "Bogotá  ·  En arriendo",
+    "etiqueta_precio": "CANON MENSUAL",
+    "precio": "$2.190.000",
+    "telefono": "317 375 7670",
+    "etiquetas": ["48 m²", "2 hab.", "1 baño", "Patio"]
+  },
+  "caracteristicas": [
+    {"valor": "48 m²", "texto": "Área", "icono": "area"},
+    {"valor": "2", "texto": "Habitaciones", "icono": "cama"},
+    {"valor": "1", "texto": "Baño", "icono": "bano"},
+    {"valor": "Sí", "texto": "Patio", "icono": "patio"}
+  ],
+  "espacios": [
+    {"titulo": "Comedor luminoso", "descripcion": "Techo translúcido y piso de madera."},
+    {"titulo": "Hall de alcobas", "descripcion": "Pisos en madera natural."},
+    {"titulo": "Habitación principal", "descripcion": "Clóset y ventilación natural."},
+    {"titulo": "Segunda habitación", "descripcion": "Detalles en madera."},
+    {"titulo": "Baño", "descripcion": "Enchapado completo."},
+    {"titulo": "Cocina", "descripcion": "Compacta y funcional."},
+    {"titulo": "Cocina equipada", "descripcion": "Lista para usar."}
+  ],
+  "tomas": [
+    {"inicio": 0.8,  "duracion_tiempos": 6, "espacio": 0},
+    {"inicio": 4.4,  "duracion_tiempos": 4, "espacio": 0},
+    {"inicio": 8.6,  "duracion_tiempos": 4, "espacio": 1},
+    {"inicio": 14.4, "duracion_tiempos": 4, "espacio": 2},
+    {"inicio": 19.0, "duracion_tiempos": 4, "espacio": 3},
+    {"inicio": 25.3, "duracion_tiempos": 4, "espacio": 4},
+    {"inicio": 33.0, "duracion_tiempos": 4, "espacio": 5},
+    {"inicio": 37.9, "duracion_tiempos": 4, "espacio": 6}
+  ]
+}
